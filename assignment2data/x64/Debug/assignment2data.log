@@ -1,0 +1,9 @@
+﻿  app.cpp
+C:\Users\User\Desktop\data struct assignment 2\app.cpp(40,25): warning C4129: 'F': unrecognized character escape sequence
+  BST.cpp
+  BTNode.cpp
+  Node.cpp
+  Queue.cpp
+  Student.cpp
+  Generating Code...
+  assignment2data.vcxproj -> C:\Users\User\source\repos\assignment2data\x64\Debug\assignment2data.exe
